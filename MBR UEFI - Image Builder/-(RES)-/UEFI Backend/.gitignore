@@ -1,8 +1,0 @@
-*.d
-*.o
-*.out
-*.map
-*.list
-NvVars
-**/bootx64.efi
-!Backend/bootx64.efi
